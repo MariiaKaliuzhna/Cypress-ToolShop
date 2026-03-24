@@ -1,3 +1,3 @@
-export const validateAddingToFavorite = (msg : string) => {
-    cy.get('[role=alert]').should('be.visible').and('have.text', msg);
+export const validateToastMessage = (msg : string) => {
+    cy.get('[role=alert]').should('be.visible').and('contain.text', msg);
 }

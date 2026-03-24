@@ -5,4 +5,9 @@ export const headerSelectors = {
   contact: '[data-test="nav-contact"]',
   profile: '[data-test="nav-menu"]',
   language: '[data-test="language-select"]',
+  cartIndicator : '#lblCartCount'
 };
+
+export const validateCartIndicator = (index : string) => {
+  cy.get(headerSelectors.cartIndicator).should('have.text', index);
+}
